@@ -1,40 +1,21 @@
 # Mandip Yadav — Portfolio
 
-Static site: no build step. Everything is in `index.html`.
+A static website. There is no build step: open `index.html` or upload the files as they are.
 
-## Upload to GitHub (website only, no terminal)
-1. Sign in at github.com and click **New repository**. Name it `mandip-portfolio-new` (or any name), set it to **Public**, and click **Create repository**.
-2. On the new repo page click **uploading an existing file**.
-3. Unzip this package, open the `mandip-portfolio` folder, select **everything inside it** (including the `assets` folder and the hidden `.nojekyll` file) and drag it into the browser. `index.html` must sit at the top level of the repo.
-4. Click **Commit changes**.
-5. Go to **Settings → Pages**. Under **Build and deployment**, set Source to **Deploy from a branch**, choose branch **main** and folder **/ (root)**, then **Save**.
-6. Wait 1–2 minutes. Your site is live at `https://mandip000.github.io/<repo-name>/`.
+## Upload to GitHub (website only)
+1. Unzip this package. Open the `mandip-portfolio` folder and select **everything inside it** (including the `assets` folder and the hidden `.nojekyll` file).
+2. On your repository page choose **Add file → Upload files**, drag everything in, and click **Commit changes**. `index.html` must sit at the top level of the repository, not inside a folder.
+3. Go to **Settings → Pages**. Set Source to **Deploy from a branch**, choose **main** and **/ (root)**, then **Save**.
+4. After 1–2 minutes your site is live at `https://mandip000.github.io/<repository-name>/`. Hard-refresh with Ctrl + Shift + R.
 
-## Upload with git (terminal)
-```
-cd mandip-portfolio
-git init && git add . && git commit -m "Portfolio"
-git branch -M main
-git remote add origin https://github.com/mandip000/mandip-portfolio-new.git
-git push -u origin main
-```
-Then do step 5 above.
+## Edit your information
+Open `index.html` and find `const DATA=` and the `Object.assign(DATA,{projects:[` block. Change projects, links, stack and contact details there.
 
-## Edit your info
-Open `index.html`, find `const DATA=` near the bottom. Change email, phone, projects, stack, certificates and process there.
-
-## Live demo links for projects
-The site reads your public repos and matches them by name (aquarius, weather, emotion). A project’s LIVE DEMO opens the repo’s Website field or its GitHub Pages address. To set one manually, add `demo:"https://..."` to that project in `DATA`.
+## Project live links
+Each project has a `demo:"https://..."` value. Live demos are set for VisionGuard Enforcement and WeatherInsight.
 
 ## Images
-Project screenshots go in `assets/projects/` as `aquarius.jpg`, `weather.jpg`, `emotion.jpg`, `calculator.jpg`. Certificate PDFs are in `assets/certificates/`.
+Project images are in `assets/projects/` and `assets/img/`. Replace a file with one of the same name to update it. Your CV is `assets/cv/Mandip_Yadav_CV.pdf`.
 
-## Optional: Vercel
-Import the repo at vercel.com/new. Framework: Other. No build command, output directory `.`.
-
-## CV
-Your CV is at `assets/cv/Mandip_Yadav_CV.pdf`. To update it, replace that file with the same name.
-
-## Extra features
-- Press 1–7 to jump between sections; Ctrl/Cmd + K opens search, which also switches the accent colour.
-- On the live site the page is installable and works offline (`manifest.json`, `sw.js`).
+## Shortcuts
+Press 1–7 to jump between sections. Ctrl/Cmd + K opens search.
